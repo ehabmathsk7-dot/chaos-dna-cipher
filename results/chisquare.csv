@@ -1,0 +1,5 @@
+image,chi2_plain,chi2_cipher_mean,n_keys,verdict
+lena_512,158338.65,251.76,10,PASS
+peppers_512,109487.48,245.89,10,PASS
+baboon_512,187380.85,261.01,10,PASS
+cameraman_512,321348.64,251.08,10,PASS

@@ -1,0 +1,2 @@
+xor_recovery,eqkey_recovery,eqkey_npcr,kpa_recovery,chance_level,npcr_C0_C1,max_success_rate,verdict
+0.003967,0.006348,99.365234,0.006104,0.003906,99.688721,0.006348,ATTACK FAILED

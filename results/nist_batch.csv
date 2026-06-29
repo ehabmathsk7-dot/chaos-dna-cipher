@@ -1,0 +1,42 @@
+test_name,proportion_pass,proportion_CI_low,uniformity_PT,verdict
+Frequency (Monobit),1.0000,0.9498,0.599316,PASS
+Block Frequency,0.9818,0.9498,0.818179,PASS
+Runs,0.9636,0.9498,0.748981,PASS
+Longest Run of Ones,1.0000,0.9498,0.599316,PASS
+Binary Matrix Rank,0.9818,0.9498,0.561847,PASS
+Spectral (DFT),1.0000,0.9498,0.928429,PASS
+Non-overlapping Template,0.9818,0.9498,0.208233,PASS
+Overlapping Template,0.9818,0.9498,0.251604,PASS
+Maurer's Universal,1.0000,0.9498,0.561847,PASS
+Linear Complexity,1.0000,0.9498,0.420663,PASS
+Serial (1),1.0000,0.9498,0.637119,PASS
+Serial (2),1.0000,0.9498,0.964295,PASS
+Approximate Entropy,0.9818,0.9498,0.357895,PASS
+Cumulative Sums (Fwd),1.0000,0.9498,0.561847,PASS
+Cumulative Sums (Bwd),1.0000,0.9498,0.275709,PASS
+Random Excursions (-4),0.9636,0.9498,0.637119,PASS
+Random Excursions (-3),1.0000,0.9498,0.849861,PASS
+Random Excursions (-2),0.9818,0.9498,0.275709,PASS
+Random Excursions (-1),0.9818,0.9498,0.674920,PASS
+Random Excursions (+1),0.9818,0.9498,0.125596,PASS
+Random Excursions (+2),1.0000,0.9498,0.154550,PASS
+Random Excursions (+3),1.0000,0.9498,0.674920,PASS
+Random Excursions (+4),0.9818,0.9498,0.072800,PASS
+RE Variant (-9.0),0.9818,0.9498,0.599316,PASS
+RE Variant (-8.0),0.9818,0.9498,0.992825,PASS
+RE Variant (-7.0),0.9818,0.9498,0.637119,PASS
+RE Variant (-6.0),0.9818,0.9498,0.005429,PASS
+RE Variant (-5.0),0.9818,0.9498,0.112949,PASS
+RE Variant (-4.0),0.9818,0.9498,0.599316,PASS
+RE Variant (-3.0),1.0000,0.9498,0.599316,PASS
+RE Variant (-2.0),1.0000,0.9498,0.948119,PASS
+RE Variant (-1.0),1.0000,0.9498,0.420663,PASS
+RE Variant (+1.0),0.9818,0.9498,0.188880,PASS
+RE Variant (+2.0),0.9818,0.9498,0.818179,PASS
+RE Variant (+3.0),0.9818,0.9498,0.301460,PASS
+RE Variant (+4.0),1.0000,0.9498,0.328861,PASS
+RE Variant (+5.0),1.0000,0.9498,0.561847,PASS
+RE Variant (+6.0),1.0000,0.9498,0.599316,PASS
+RE Variant (+7.0),1.0000,0.9498,0.328861,PASS
+RE Variant (+8.0),0.9818,0.9498,0.489065,PASS
+RE Variant (+9.0),0.9818,0.9498,0.525011,PASS

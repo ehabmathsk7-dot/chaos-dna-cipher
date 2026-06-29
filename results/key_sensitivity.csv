@@ -1,0 +1,5 @@
+metric,value
+enc_NPCR_mean,99.6168
+enc_UACI_mean,33.4909
+dec_wrongkey_NPCR,99.6281
+dec_correctkey_recovered_pct,100.00

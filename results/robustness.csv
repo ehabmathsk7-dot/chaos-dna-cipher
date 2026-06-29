@@ -1,0 +1,9 @@
+test_type,level,psnr,ssim
+gaussian,v=0.001,9.7894,0.0220
+gaussian,v=0.005,9.7408,0.0207
+gaussian,v=0.01,9.6857,0.0199
+salt_pepper,d=0.01,9.8958,0.0245
+salt_pepper,d=0.05,9.8511,0.0220
+crop,1/16,15.7572,0.1612
+crop,1/8,14.1358,0.1133
+crop,1/4,12.4266,0.0739

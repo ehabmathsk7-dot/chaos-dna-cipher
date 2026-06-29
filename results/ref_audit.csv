@@ -1,0 +1,52 @@
+key,doi,status,cr_year,cr_volume,cr_pages,cr_title
+jiang2023crypt,10.3390/e25030395,OK,2023,25,395,Cryptanalysis of an Image Encryption Algorithm Based on Two-Dimensional Hypercha
+ismail2018logistic,10.1016/j.jare.2018.01.009,OK,2018,10,85-98,Generalized double-humped logistic map-based medical image encryption
+shao2023plsm,10.1109/ACCESS.2023.3257349,OK,2023,11,27477-27488,Chaotic Image Encryption Using Piecewise-Logistic-Sine Map
+niu2024dual,10.1007/s11042-024-19157-0,OK,2024,,,A dual image encryption method based on improved Henon mapping and improved Logi
+kanwal2022henon,10.3390/s22124359,OK,2022,22,4359,"An Effective Color Image Encryption Based on Henon Map, Tent Chaotic Map, and Or"
+wu2018henonsine,10.1016/j.sigpro.2018.06.008,TITLE,2018,153,11-23,Image encryption using 2D Hénon-Sine map and DNA approach
+dinu2025maps,10.3390/math13162588,OK,2025,13,2588,"Image Encryption Using Chaotic Maps: Development, Application, and Analysis"
+chai2017dna,10.1007/s00521-017-2993-9,OK,2017,31,219-237,A novel image encryption scheme based on DNA sequence operations and chaotic sys
+zhang2018dna,10.1007/s11042-017-5585-x,OK,2018,77,21589-21615,The image encryption algorithm based on chaos and DNA computing
+yousif2022bit,10.1007/s11042-022-12762-x,OK,2022,81,27453-27493,"A new image encryption based on bit replacing, chaos and DNA coding techniques"
+mou2024dynamic,10.1088/1402-4896/ad3ff1,OK,2024,99,065201,Color image encryption algorithm based on novel dynamic DNA encoding and chaotic
+zhu2018sha256,10.3390/e20090716,OK,2018,20,716,A New Image Encryption Algorithm Based on Chaos and Secure Hash SHA-256
+zhao2025crypt,10.3390/e27010040,OK,2025,27,40,Cryptanalysis of an Image Encryption Algorithm Using DNA Coding and Chaos
+lin2020crypt,10.3390/e22050589,OK,2020,22,589,Cryptanalysis and Improvement of a Chaotic Map-Based Image Encryption System Usi
+chen2022asymmetric,10.1016/j.ijleo.2022.169676,OK,2022,267,169676,"An asymmetric image encryption scheme based on hash SHA-3, RSA and compressive s"
+khan2020dna,10.1109/ACCESS.2020.3020917,OK,2020,8,159732-159744,DNA and Plaintext Dependent Chaotic Visual Selective Image Encryption
+zhu2021bitplane,10.3390/e23050505,OK,2021,23,505,Security Analysis and Improvement of an Image Encryption Cryptosystem Based on B
+xu2024prcfm,10.1088/1402-4896/ad8bfc,OK,2024,99,125220,A plaintext-related and ciphertext feedback mechanism for medical image encrypti
+zhu2023cpa,10.1007/s11042-023-14630-8,OK,2023,82,22835-22852,An efficient chosen-plaintext attack and improvement on an image encryption algo
+li2019tworound,10.1007/s11071-019-04771-7,OK,2019,96,31-47,Cryptanalysis and improvement in a chaotic image cipher using two-round permutat
+zhang2022crypt,10.3390/e24111551,OK,2022,24,1551,Cryptanalysis of an Image Encryption Algorithm Based on a 2D Hyperchaotic Map
+chen2023global,10.3390/e25030476,OK,2023,25,476,A Novel Chaotic Image Encryption Scheme Armed with Global Dynamic Selection
+dhall2025cca,10.1142/S0218127425501858,OK,2025,35,,A Chosen-Ciphertext Attack for Chaos-Based Image Encryption
+zhou2024divide,10.1007/s11071-024-09646-0,OK,2024,112,11571-11594,On the divide-and-conquer attack of a plaintext related image chaotic encryption
+huang2018simple,10.3390/e20070535,OK,2018,20,535,A Simple Chaotic Map-Based Image Encryption System Using Both Plaintext Related 
+alawida2023permutation,10.1016/j.jksuci.2023.101595,OK,2023,35,101595,A novel chaos-based permutation for image encryption
+khan2021compressive,10.1016/j.jisa.2020.102711,OK,2021,58,102711,Chaos and compressive sensing based novel image encryption scheme
+zhang2017plaintext,10.1007/s11042-017-4577-1,OK,2017,77,6647-6669,A plaintext-related image encryption algorithm based on chaos
+wen2023bitlevel,10.1007/s11042-023-14921-0,OK,2023,83,4133-4149,Security analysis of a color image encryption based on bit-level and chaotic map
+chen2018crypt,10.1007/s11071-018-4332-9,OK,2018,93,2399-2413,Cryptanalysis and improvement in an image encryption scheme using combination of
+zhou2024break,10.1016/j.chaos.2024.114623,OK,2024,181,114623,Break an enhanced plaintext-related chaotic image encryption algorithm
+wen2024bitlevel,10.1016/j.jestch.2024.101634,OK,2024,51,101634,Cryptanalyzing a bit-level image encryption algorithm based on chaotic maps
+wen2021fractional,10.3390/e23020258,OK,2021,23,258,Security Analysis of a Color Image Encryption Algorithm Using a Fractional-Order
+chai2016dynamic,10.1007/s11042-016-3585-x,OK,2016,76,9907-9927,A new chaos-based image encryption algorithm with dynamic key selection mechanis
+wen2023secure,10.1016/j.isci.2023.108610,OK,2024,27,108610,Secure image encryption algorithm using chaos-based block permutation and weight
+li2019lightweight,10.3390/app9030494,OK,2019,9,494,Cryptanalysis of Permutation–Diffusion-Based Lightweight Chaotic Image Encryptio
+li2018color,10.1109/ACCESS.2018.2867111,OK,2018,6,47102-47111,Cryptanalyzing a Color Image Encryption Scheme Based on Hybrid Hyper-Chaotic Sys
+wen2023crypt,10.1016/j.jksuci.2023.101612,OK,2023,35,101612,Cryptanalyzing an image cipher using multiple chaos and DNA operations
+qayyum2020dynamic,10.1109/ACCESS.2020.3012912,OK,2020,8,140876-140895,Chaos-Based Confusion and Diffusion of Image Pixels Using Dynamic Substitution
+zhu2018combined,10.3390/e20110843,OK,2018,20,843,Improved Cryptanalysis and Enhancements of an Image Encryption Scheme Using Comb
+niu2020genetic,10.1007/s11042-020-09237-2,OK,2020,79,25613-25633,An image encryption approach based on chaotic maps and genetic operations
+niu2024fourd,10.1038/s41598-024-57756-x,OK,2024,14,,Image encryption scheme based on improved four-dimensional chaotic system and ev
+hazzazi2026cpa,10.1016/j.array.2025.100642,OK,2026,29,100642,Chosen-plaintext attacks on image ciphers based on nonlinear dynamical systems
+chen2020crypt,10.1109/TCSVT.2020.3021908,OK,2021,31,2494-2508,Cryptanalysis of Image Ciphers With Permutation-Substitution Network and Chaos
+liu2015cpa,10.1007/s11071-016-2642-3,OK,2016,84,2241-2250,Chosen-plaintext attack of an image encryption scheme based on modified permutat
+wu2021adversarial,10.1080/09500340.2021.1900440,OK,2021,68,409-418,Image encryption based on adversarial neural cryptography and SHA controlled cha
+zhu2018sbox,10.3390/sym10090399,OK,2018,10,399,Cryptanalysis and Improvement on an Image Encryption Algorithm Design Using a No
+zou2023zigzag,10.1109/ACCESS.2023.3311038,OK,2023,11,95396-95409,Image Encryption Based on Hyperchaotic System and Improved Zigzag Diffusion Meth
+niu2020plaintext,10.1109/ACCESS.2020.2970103,OK,2020,8,22082-22093,A Novel Plaintext-Related Image Encryption Scheme Based on Chaotic System and Pi
+li2024sixd,10.1007/s11042-023-15550-3,"YEAR(mine=2024,cr=2023)",2023,83,5351-5368,An image encryption algorithm based on 6-dimensional hyper chaotic system and DN
+aouissaoui2021correlated,10.1049/ipr2.12261,OK,2021,15,2770-2786,Robustly correlated key‐medical image for DNA‐chaos based encryption
